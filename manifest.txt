@@ -1,0 +1,4 @@
+# ESTILO,VERSION,BYTES,MD5,URL
+PILOT,2.14,2393728,6782d725a525b016f355d62c5fdf0df5,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/pilot/miniFMC_PILOT_2.14.bin
+MATRIX,M1.4,2423904,22828a68edbe919be40f87ad8c8ee9af,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/matrix/miniFMC_MATRIX_M1.4.bin
+CYBER,C1.3,2415600,f5ac3cd9842ba656e8725bf3977d1966,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/cyber/miniFMC_CYBER_C1.3.bin
