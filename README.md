@@ -1,7 +1,7 @@
 # miniFMC firmware (OTA)
 
-Firmwares del reloj miniFMC que se instalan por WiFi desde
-**CONFIG > NEXT>> > UPDATE>**. El reloj puede instalar cualquier estilo y
+Firmwares del reloj miniFMC que se instalan por WiFi desde el menú
+UPDATE del propio reloj. El reloj puede instalar cualquier estilo y
 conserva los ajustes, la WiFi y los tonos.
 
 | Estilo | Carpeta | Versiones |
