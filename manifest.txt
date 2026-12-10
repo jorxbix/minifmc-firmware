@@ -2,4 +2,4 @@
 PILOT,2.15,2393728,ce6ffb6fac654dd550ef864dca0d1133,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/pilot/miniFMC_PILOT_2.15.bin
 MATRIX,M1.5,2423904,ae7fb8b4a6a7146110d8c7b6e8f1b687,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/matrix/miniFMC_MATRIX_M1.5.bin
 CYBER,C1.4,2415600,849309c490900380e97e65aed012328c,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/cyber/miniFMC_CYBER_C1.4.bin
-ANALOG,A1.1,2414192,3025125ab9e76369828c213e338279c1,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/analog/miniFMC_ANALOG_A1.1.bin
+ANALOG,A1.2,2414176,c8a928f76963769c953febf340aa0ebf,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/analog/miniFMC_ANALOG_A1.2.bin
