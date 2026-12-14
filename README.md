@@ -6,9 +6,15 @@ conserva los ajustes, la WiFi y los tonos.
 
 | Estilo | Carpeta | Versiones |
 |---|---|---|
-| PILOT | `pilot/` | `<x.y>` |
+| PILOT | `pilot/` | `<x.y>` (desde la 3.0: ciudad y tiempo) |
+| PILOTPRO | `pilotpro/` | `<x.y>` (desde la 2.16: METAR, TAF y STATION) |
 | MATRIX | `matrix/` | `M<x.y>` |
 | CYBER | `cyber/` | `C<x.y>` |
+
+Los cuatro tienen INDEX > STYLE para elegir reloj digital o analógico en
+HOME. Hasta el 14-12-2026, `pilot/` (2.14 y 2.15) era lo que ahora es
+PILOTPRO, y `analog/` (A1.0 a A1.2) el estilo ANALOG, que ahora es PILOT;
+esos binarios se conservan, pero ya no salen en el manifiesto.
 
 ## manifest.txt
 
