@@ -2,4 +2,4 @@
 PILOTPRO,2.16,2400768,4648609b25fa28cd06bb01b736a96ac6,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/pilotpro/miniFMC_PILOTPRO_2.16.bin
 PILOT,3.1,2415456,b95e3fbbce5776ed33f00907615a5ec3,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/pilot/miniFMC_PILOT_3.1.bin
 MATRIX,M1.9,2427968,8115ad26bb39aba9663cb6851a0687b4,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/matrix/miniFMC_MATRIX_M1.9.bin
-CYBER,C1.7,2419520,1e3ee29f9e2ed298ff21dd9a62531d8e,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/cyber/miniFMC_CYBER_C1.7.bin
+CYBER,C1.8,2419568,5a8015a634d7ef21cc133f0577b667f8,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/cyber/miniFMC_CYBER_C1.8.bin
