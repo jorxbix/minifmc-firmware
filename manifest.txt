@@ -1,5 +1,5 @@
 # ESTILO,VERSION,BYTES,MD5,URL
-PILOTPRO,2.16,2400768,4648609b25fa28cd06bb01b736a96ac6,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/pilotpro/miniFMC_PILOTPRO_2.16.bin
-PILOT,3.2,2416224,e9a846187ac21eac031fbb500b6a966f,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/pilot/miniFMC_PILOT_3.2.bin
-MATRIX,M1.10,2428192,33fd7354e9ea73ac278959e99cab238c,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/matrix/miniFMC_MATRIX_M1.10.bin
-CYBER,C1.9,2419776,e40756a3df1a01e1e0a05759311b2ff2,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/cyber/miniFMC_CYBER_C1.9.bin
+PILOT,3.3,2415232,04f534a2a64c232c1fab1a287f962789,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/pilot/miniFMC_PILOT_3.3.bin
+PILOTPRO,2.17,2401136,cb8d4d08ca132e1736431358c8907ab8,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/pilotpro/miniFMC_PILOTPRO_2.17.bin
+MATRIX,M1.11,2427200,8c567b7ffe5773dab9d36c959babd995,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/matrix/miniFMC_MATRIX_M1.11.bin
+CYBER,C1.10,2419360,3e524e9e4ce9c0ed80743a5803fcd5b7,https://raw.githubusercontent.com/jorxbix/minifmc-firmware/main/cyber/miniFMC_CYBER_C1.10.bin
